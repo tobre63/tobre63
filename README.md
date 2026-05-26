@@ -173,14 +173,6 @@ https://happy-groceries.itch.io/happy-groceries
 
 ---
 
-# Currently Listening To
-
-<img src="https://spotify-github-profile.vercel.app/api/view?uid=31xxxxxxxx&cover_image=true&theme=default"/>
-
-(Optional)
-
----
-
 # Connect With Me
 
 <p align="left">
