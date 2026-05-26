@@ -1,75 +1,202 @@
-# 👋 Hi, I'm António Bré
+<div align="center">
 
-### 🎮 Game Developer • 🎨 Graphic Design Student • 💻 Programmer
+# António Bré
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=30&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=900&lines=Game+Developer;Future+Graphic+Designer;Programmer+%7C+Creative+Developer;Building+Interactive+Experiences"/>
 
-## 🚀 About Me
+<br>
 
-- 🔭 I’m currently working on improving my game development and design skills
-- 🌱 I’m currently learning **Graphic Design**, visual storytelling, and advanced game development workflows
-- 👯 I’m looking to collaborate on **games, interactive experiences, and creative design projects**
-- 🤔 I’m looking to improve my **Unity pipeline, optimisation techniques, and professional workflow**
-- 💬 Ask me about **game dev, C++, PHP, MySQL, HTML, CSS, Roblox Studio, Unity, Photoshop, Blender, Aseprite**
-- 📫 Contact: **zzantoniobrezz63@gmail.com**
-- ⚡ Fun fact: I created a horror game called **Happy Groceries** on itch.io
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=181818"/>
+
+</div>
 
 ---
 
-## 🧠 Tech Stack
+# About Me
 
-### 💻 Programming
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+Hey — I'm **António Bré**, a **17-year-old developer from Portugal**.
 
-### 🎮 Game Engines
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)
+I recently completed my **Professional Programming Course**, achieving:
 
-### 🎨 Design Tools
-![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge)
+🏅 **Final Grade → 16/20**  
+🏆 **Final Project (PAP) → 18/20**
+
+For my PAP, I designed and developed a **complete horror game experience**, combining programming, game systems, visuals, and atmosphere.
+
+I'm now preparing to study **Graphic Design**, with the goal of combining **technology + design + interactive media**.
+
+I enjoy creating projects that feel polished, immersive, and visually coherent.
 
 ---
 
-## 📊 GitHub Stats
+# What I'm Doing
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+🔭 Currently working on:
+- Personal portfolio projects
+- Game concepts & mechanics
+- Improving UI/UX and visual design
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+🌱 Currently learning:
+- Graphic Design
+- Advanced composition
+- Branding & visual communication
+- Better game production workflows
+
+👯 Looking to collaborate on:
+- Indie Games
+- Creative Development
+- UI / UX Projects
+- Design + Programming projects
+
+🤔 Looking for help with:
+- Professional workflows
+- Unity optimisation
+- Portfolio building
+
+💬 Ask me about:
+- Game Development
+- C++
+- PHP
+- MySQL
+- HTML / CSS
+- Unity
+- Roblox Studio
+- Photoshop
+- Blender
+- Aseprite
+
+📫 Reach me:
+**zzantoniobrezz63@gmail.com**
+
+⚡ Fun fact:
+I enjoy building horror experiences and mixing development with visual design.
 
 ---
 
-## 🎯 Featured Project
+# Tech Stack
 
-### 🛒 Happy Groceries (Horror Game)
-🎮 A stylized horror experience blending simple visuals with psychological tension.  
-🔗 https://happy-groceries.itch.io/happy-groceries
+## Languages
 
----
-
-## 🤝 Collaboration
-
-I’m open to:
-- Indie game projects
-- Creative coding experiments
-- UI/UX or game design collaborations
-- Small team-based projects
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp"/>
+<img src="https://skillicons.dev/icons?i=php"/>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+<img src="https://skillicons.dev/icons?i=html"/>
+<img src="https://skillicons.dev/icons?i=css"/>
+</p>
 
 ---
 
-## 📫 Contact Me
+## Game Development
 
-📧 Email: **zzantoniobrezz63@gmail.com**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=unity"/>
+</p>
+
+Additional:
+- Roblox Studio
 
 ---
 
-## ⚡ Final Note
+## Design & Creative
 
-> “I enjoy turning ideas into playable experiences and visuals that tell a story.”
+<p align="left">
+<img src="https://skillicons.dev/icons?i=photoshop"/>
+<img src="https://skillicons.dev/icons?i=blender"/>
+</p>
+
+Additional:
+- Aseprite
 
 ---
+
+# Experience
+
+### Programming
+█████████░░ 85%
+
+### Game Development
+████████░░░ 80%
+
+### Graphic Design
+███████░░░░ 70%
+
+### Teamwork
+██████████░ 95%
+
+### Problem Solving
+█████████░░ 90%
+
+---
+
+# Featured Project
+
+## 🛒 Happy Groceries
+
+A horror game developed as my final project.
+
+Features:
+- Horror atmosphere
+- Environmental storytelling
+- Game mechanics
+- Complete project pipeline
+
+🎮 Play here:
+
+https://happy-groceries.itch.io/happy-groceries
+
+---
+
+# GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 2026 Goals
+
+- Build stronger portfolio projects
+- Start Graphic Design studies
+- Publish more games
+- Improve 3D and visual skills
+- Learn modern design systems
+
+---
+
+# Currently Listening To
+
+<img src="https://spotify-github-profile.vercel.app/api/view?uid=31xxxxxxxx&cover_image=true&theme=default"/>
+
+(Optional)
+
+---
+
+# Connect With Me
+
+<p align="left">
+
+<a href="mailto:zzantoniobrezz63@gmail.com">
+<img src="https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+## Thanks for visiting
+
+*"Creating games, designing experiences."*
+
+</div>
